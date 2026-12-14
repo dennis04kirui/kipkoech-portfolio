@@ -1,43 +1,43 @@
-Dennis Kipkoech | Personal Portfolio
+Dennis Kipkoech – Personal Portfolio
 
-A personal portfolio website developed using Python and Flask to present my background in Information Technology, technical skills, practical experience and software projects.
+This is my personal portfolio website, built to introduce myself, share my background in Information Technology, and showcase some of the work I have done.
 
-About the Project
+I created it using Python and Flask, with HTML, CSS and JavaScript for the website's interface. The aim was to have one place where people can learn about my skills, experience, education and projects.
 
-This website serves as my professional online portfolio. It provides an overview of my education, IT experience, technical capabilities and selected projects.
+About Me
 
-I built it to demonstrate my interest in web development and my ability to apply programming skills to practical projects.
+I am an Information Technology graduate from the University of Embu with an interest in IT support, networking, information systems and software development.
 
-Features
+Through my academic work and practical experience, I have gained exposure to computer setup, Windows installation, printer support, basic network troubleshooting and fibre internet installation. I also enjoy using Python to build small applications.
 
-- Professional personal introduction.
-- About section and educational background.
-- Technical skills and work experience.
-- Selected software and academic projects.
-- Contact information and professional links.
-- CV viewing and download.
-- Responsive layout for mobile and desktop screens.
-- Protected CV management area.
+What You Will Find on the Website
+
+- A short introduction and professional background.
+- My technical skills and areas of interest.
+- My work and industrial attachment experience.
+- Projects I have worked on.
+- My education background.
+- My CV, available to view or download.
+- Contact details and professional links.
 
 Technologies Used
 
-Technology| Purpose
-Python| Backend programming
-Flask| Web application framework
-HTML| Page structure
-CSS| Styling and responsive layout
-JavaScript| Frontend interactions
-Gunicorn| Production application server
-Git and GitHub| Version control and source code hosting
-Render| Application deployment
+- Python
+- Flask
+- HTML
+- CSS
+- JavaScript
+- Git and GitHub
+- Gunicorn
+- Render
 
 Project Structure
 
 kipkoech-portfolio/
-│
-├── app.py
-├── requirements.txt
-├── .gitignore
+app.py
+requirements.txt
+├── templates/
+│   └── index.html
 │
 ├── static/
 │   ├── css/
@@ -47,54 +47,47 @@ kipkoech-portfolio/
 │   └── files/
 │       └── Dennis_Kipkoech_CV.pdf
 │
-└── templates/
-    └── index.html
+└── .gitignore
 
-Running Locally
+Running the Project Locally
 
-Clone the repository:
+To run the website on your computer:
+
+1. Clone the repository:
 
 git clone https://github.com/dennis04kirui/kipkoech-portfolio.git
 
-Enter the project directory:
+2. Open the project folder:
 
 cd kipkoech-portfolio
 
-Install dependencies:
+3. Install the required packages:
 
 pip install -r requirements.txt
 
-Configure the required environment variables:
+4. Set the required environment variables, including "SECRET_KEY" and "UPLOAD_PASSWORD_HASH", before running the application.
 
-SECRET_KEY=your-secret-key
-UPLOAD_PASSWORD_HASH=your-password-hash
-
-Run the application:
+5. Start the application:
 
 python app.py
 
-Open your browser at:
+6. Open your browser and visit:
 
 http://127.0.0.1:5000
 
 Deployment
 
-The application is deployed using Render with Gunicorn as the production server.
+The website is deployed using "Render" (https://render.com/), with the source code maintained on GitHub.
 
-Developer
+Get in Touch
 
 Dennis Kipkoech
-
-BSc Information Technology Graduate
 
 - GitHub: https://github.com/dennis04kirui
 - LinkedIn: https://www.linkedin.com/in/dennis-kipkoech-a8b60a335
 - Email: sinnediurik@gmail.com
-
-Purpose
-
-This project is part of my practical learning in Python programming, web application development and deployment. I continue to improve it as I develop my technical skills.
+- Phone: +254 704 096 395
 
 ---
 
-Built and maintained by Dennis Kipkoech.
+This project is part of my learning journey in web development. I will continue improving it as I gain more experience and work on new projects.
